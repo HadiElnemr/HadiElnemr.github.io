@@ -19,3 +19,6 @@ docs/SHOWCASE.md
 ^https://www\.unibw\.de/
 # LinkedIn answers bots with status 999
 ^https://([a-z]+\.)?linkedin\.com/
+^https://www\.tum\.de/
+# Springer DOIs redirect-loop for bots
+^https://doi\.org/10\.1007/
