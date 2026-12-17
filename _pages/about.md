@@ -6,7 +6,7 @@ subtitle: Doctoral candidate in Cyber-Physical Systems group at TUM Heilbronn
 
 profile:
   align: right
-  image: personal_sony_image.png
+  image: personal_img_2026.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Heilbronn, Germany</p>
