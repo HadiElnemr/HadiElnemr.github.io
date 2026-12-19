@@ -19,3 +19,8 @@ vendor
 # Python bytecode from bin/ helper scripts
 __pycache__/
 *.pyc
+
+# old CV PDFs: kept locally, not published
+assets/pdf/Hadi_CV_2023_May.pdf
+assets/pdf/Hadi_CV_2025___April.pdf
+assets/pdf/Hadi_CV_2025___July.pdf
